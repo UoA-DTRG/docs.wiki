@@ -7,17 +7,18 @@ This document contains a simple how to style guide for using the horizonal thrus
 
 This section outlines how to configure and use the DTRG HT feature. 
 
-> [!WARNING] Warning
+> [!WARNING]
 > This guide demonstrates the recommended configuration however it should be noted that with the use of parameters this behaviour can be customized. Please make sure that you check the parameters of any **UAV and transmitter** before you attempt to use this feature.
 
 ### Step 1 - Firmware 
 
 Ensure that the flight controller is running the most up to date version of the DTRG PX4 firmware. If any of the following parameters are missing this likely indicates that the firmware is out of date.
 
-> [!TIP] INFO
+> [!IMPORTANT]
 > This feature was introduced in Custom FW. Ver. 1.1.0. To use this feature please ensure the firmware on the flight controller is  1.1.0 or above.
-> ![[Pasted image 20250722150734.png]]
->
+> <img src="/resources/images/custom-firmware-example.png" width="200"/>
+
+
 
 The required firmware binary can be found at https://github.com/UoA-DTRG/PX4-Autopilot under releases or by building from the source code for your required build. Build instructions are available in the DTRG documentation along with official guides on the PX4 Wiki.
 ### Step 2 - Configuration
@@ -33,7 +34,7 @@ DTRG_HT_MAX - Limits for the level of horizontal thrust to demand before to avoi
 DTRG_R_MAX - Limit for the maximum roll angle setpoint when using HT in a position based mode
 DTRG_P_MAX - Limit for the maximum pitch angle setpoint when using HT in a position based mode
 
-> [!NOTE] PPM Channel Limits
+> [!NOTE]
 > Receivers such as the TGY-iA10 that only work with PPM only have 8 channels available, PX4 will be unable to receive any inputs on channels 9 and above. The recommended configuration requires use of a SBUS, IBUS, or CRSF receiver that allows 10 or more channels
 
 The recommended channel configuration is as follows:
@@ -55,17 +56,19 @@ Setup the radio transmitter. Setup the transmitter how you would like ensuring t
 The recommended configuration is two flight modes in the EdgeTX model one for attitude and one for horizontal thrust flying. The flight mode switch is then bound to the same switch as the channel for PX4 (DTRG_HT_CH). This should be bound to SB
 
 The figure below indicates some common labels for the controls. 
-![[Pasted image 20250521165035.png]]
+![Radiomaster Boxer Example Setup](/resources/images/horizontal-thrust-radiomaster.png)
 
 In mode 1 we configure the channel outputs as normal. This is done in the mixer tab by selecting the modes which are valid for the specific mode, in this case roll and pitch channels are valid for both 1 and 2 because in mode 2 they become the HT_X and HT_Y. The roll and pitch channels however are disabled for mode 1 and only enabled in mode 2. We can also map the enable channel to either a MAX channel only enabled in flight mode 2 or the enable switch.
 
-> [!TIP] Struggling with EdgeTX? 
-> Useful resource for learning how to use EdgeTX https://youtube.com/playlist?list=PLwoDb7WF6c8lhlzE6_iA2X50bk3pIYcbb&si=ERgE0TcfTNCug-gc
+> [!TIP] 
+> **Struggling with EdgeTX?**\
+> Useful resource for learning how to use EdgeTX: https://youtube.com/playlist?list=PLwoDb7WF6c8lhlzE6_iA2X50bk3pIYcbb&si=ERgE0TcfTNCug-gc
 ### Flight Modes
 
 The HT feature works across manual and position based modes including but not limited to position, altitude and offboard. It should be noted that currently 6DOF offboard control is not possible (i.e. publishing roll and pitch setpoints in HT Offboard mode). 
 
-> [!CAUTION] Ensure channels are receiving properly!
+> [!CAUTION] 
+> **Ensure channels are receiving properly!**\
 > In some cases px4 defaults to an extreme value for the radio channel if no signal is found leading to a max control setpoint. i.e. when setting channel 9 for a PPM receiver. Please test using MAVLINK console in QGC to ensure radio signal is being received on the channel before flying.
 ### Tuning and Safety
 
@@ -117,7 +120,7 @@ The RC input is obainted through the RC_Channels topic. This topic is designed f
 
 Notice the address is shifted down by 1 from the channel number. I.e. channel 5 is mapped to ``rc_channels[4]``. Input address is obtained by grabbing the parameter set in QGC and shifting it down by 1. This address is then used in the rc_channels topic to get the current control value on the channel.
 
-RC Channels are used to inject the roll and pitch commands in HT mode when flying. S
+RC Channels are used to inject the roll and pitch commands in HT mode when flying.
 ## HT Manual Flight Mode Changes
 
 For HT in manual flight changes have been made exclusively in the mc_att_control module. These include:
