@@ -169,3 +169,23 @@ You're ready to begin your DTRG journey! Contact your supervisor to discuss your
 
 ---
 [🏠 Back to Home](Home) | [Next: Development Setup →](Development-Setup)
+
+
+
+
+## Flight Modes
+
+### Manual Modes
+- **Manual/Stabilized**: Direct pilot control with stabilization
+- **Acro**: Rate control mode for advanced pilots
+
+### Assisted Modes
+- **Altitude**: Altitude hold with manual position control
+- **Position**: GPS-assisted position hold
+- **Offboard**: External computer control
+
+### Autonomous Modes
+- **Mission**: Pre-planned waypoint missions
+- **Return to Launch (RTL)**: Automatic return to takeoff point
+- **Land**: Controlled landing sequence
+
