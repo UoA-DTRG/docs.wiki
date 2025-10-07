@@ -11,7 +11,7 @@ DTRG is a research group within the Department of Mechanical and Mechatronics En
 
 ## Documentation Sections
 
-### [PX4](sections/PX4)
+### [PX4](sections/PX4.md)
 Comprehensive guides and documentation for the custom fork of the PX4 autopilot system used in DTRG projects
 - Getting started with PX4
 - PX4 setup and configuration with QGroundControl
