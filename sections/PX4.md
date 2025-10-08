@@ -25,16 +25,16 @@ Support for vehicles with horizontal thrust components, such as the stacked-octo
 
 *upcoming features:*
 
-### [Status Monitor](#status-monitor)
+#### *[Status Monitor](#status-monitor)*
 Real-time system monitoring and status reporting for enhanced flight safety and diagnostics.
 
-### [Dynamixel Servo Control](#dynamixel-servo-control)
+#### *[Dynamixel Servo Control](#dynamixel-servo-control)*
 Easy configuration and control of Dynamixel servos with simplified parameter setup for research applications.
 
-### [Wrench Estimator](#wrench-estimator)
+#### *[Wrench Estimator](#wrench-estimator)*
 Advanced force and torque estimation capabilities for improved control system performance.
 
-### [Admittance Controller](#admittance-controller)
+#### *[Admittance Controller](#admittance-controller)*
 Adaptive control system that adjusts vehicle response based on external forces and environmental conditions.
 
 ## Resources

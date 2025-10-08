@@ -16,7 +16,7 @@ Ensure that the flight controller is running the most up to date version of the 
 
 > [!IMPORTANT]
 > This feature was introduced in Custom FW. Ver. 1.1.0. To use this feature please ensure the firmware on the flight controller is  1.1.0 or above.
-> <img src="/resources/images/custom-firmware-example.png" width="200"/>
+<img src="/resources/images/custom-firmware-example.png" width="200"/>
 
 
 

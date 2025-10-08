@@ -2,202 +2,43 @@
 
 This section covers the various unmanned aerial vehicle platforms used in DTRG research and development.
 
-## Table of Contents
 
-- [Platform Overview](#platform-overview)
-- [Multirotor Platforms](#multirotor-platforms)
-- [Fixed-Wing Aircraft](#fixed-wing-aircraft)
-- [Hybrid VTOL Systems](#hybrid-vtol-systems)
-- [Hardware Integration](#hardware-integration)
-- [Maintenance and Care](#maintenance-and-care)
+## Platform Overviews
 
-## Platform Overview
+DTRG utilizes diverse UAV platforms to support various research objectives and applications. Below is a list of UAV aircraft that are used within the group.
 
-DTRG utilizes diverse UAV platforms to support various research objectives and applications.
+### Underactuated
+- **Quadcopter**: A quadcopter with fewer control inputs than degrees of freedom, often used for research in control strategies and system identification. These include the F450, crazyflies, and the training drones.
+- **Modified Quadcopters**: Custom quadcopter designs with unique frame geometries or motor configurations to explore advanced control techniques. These include the Faintail with its additional tail fan.
+- **Stacked Octocopter**: A stacked octocopter with two layers of four rotors each. These coaxial rotor designs provide increased thrust and redundancy while maintaining a compact vertical profile.
 
-### Vehicle Categories
-- **Multirotor**: Versatile, stable platforms for research
-- **Fixed-wing**: Efficient long-range and high-speed applications
-- **VTOL**: Combined benefits of multirotor and fixed-wing
-- **Experimental**: Custom research platforms
+### Fully/Over Actuated Fixed-Tilt
 
-### Selection Criteria
-- **Mission requirements**
-- **Payload capacity**
-- **Flight duration**
-- **Environmental conditions**
-- **Research objectives**
+- **Planar Octocopter**: A planar octocopter with eight rotors arranged in a single plane, providing enhanced stability and payload capacity. Each rotor is tilted to provide both vertical and horizontal thrust components.
+- **Stacked Octocopter**: A stacked octocopter with two layers of four rotors each. This design is similar to the planar octocopter but with a more compact vertical profile, allowing for a smaller footprint. These craft include the Flamingo, Bluebird, and Tōrea, along with the larger Shoebill.
+- **Planetary Hexacopter**: A hexacopter with six rotors arranged in a single plane (planets) around two center (sun) rotors. Planets are rotated to provide both vertical and horizontal thrust components. Sun rotors are vertical only and significantly larger than the planets providing the majority of lift. These include the Ladybird and P#1.
 
-## Multirotor Platforms
+### Variable Tilt
 
-### Quadcopters
-The most common platform for DTRG research activities.
+- **Tiltrotor**: Quadcopter with four rotors that can be tilted in unison to allow for vectored thrust. This allows for vertical takeoff and landing as well as horizontal flight.
 
-#### Standard Configurations
-- **F450 Frame**: Entry-level research platform
-- **S500 Frame**: Medium payload capacity
-- **Custom Carbon Fiber**: High-performance applications
 
-#### Key Components
-- **Flight Controller**: Pixhawk series
-- **Motors**: Brushless DC motors (2212, 2216 sizes)
-- **Propellers**: 10", 11", 12" depending on configuration
-- **ESCs**: Electronic Speed Controllers (20A-40A)
-- **Battery**: LiPo 3S-6S configurations
+## Craft List
 
-### Hexacopters and Octocopters
-Higher payload and redundancy for critical missions.
+This is the list of all aircraft currently used within DTRG. More detailed information on each platform can be found in their respective documentation pages.
 
-#### Advantages
-- **Increased payload capacity**
-- **Motor failure tolerance**
-- **Improved stability**
-- **Longer flight times** (with appropriate battery)
-
-#### Applications
-- **Heavy sensor payloads**
-- **Professional photography/videography**
-- **Research equipment transport**
-- **Long-duration missions**
-
-## Fixed-Wing Aircraft
-
-### Trainer Aircraft
-Entry-level platforms for fixed-wing research.
-
-#### Popular Models
-- **Bixler Series**: Affordable and repairable
-- **Skywalker X8**: Larger payload capacity
-- **Custom Foam Builds**: Application-specific designs
-
-### High-Performance Aircraft
-Advanced platforms for specialized research.
-
-#### Characteristics
-- **Carbon fiber construction**
-- **Aerodynamic optimization**
-- **Advanced autopilot integration**
-- **Long-range capabilities**
-
-#### Applications
-- **Meteorological research**
-- **Long-range surveying**
-- **High-speed testing**
-- **Aerodynamic research**
-
-## Hybrid VTOL Systems
-
-Combining the advantages of both multirotor and fixed-wing aircraft.
-
-### VTOL Configurations
-- **Tiltrotor**: Motors rotate for vertical/horizontal flight
-- **Tailsitter**: Aircraft takes off vertically, flies horizontally
-- **Quadplane**: Fixed-wing with additional lift rotors
-
-### Design Considerations
-- **Complex control systems**
-- **Transition algorithms**
-- **Power management**
-- **Structural requirements**
-
-### DTRG VTOL Projects
-- Research into efficient transition methods
-- Control algorithm development
-- Performance optimization
-
-## Hardware Integration
-
-### Flight Controller Setup
-#### Installation Process
-1. **Mount securely** with vibration dampening
-2. **Connect sensors** (GPS, compass, airspeed)
-3. **Wire ESCs and servos** according to configuration
-4. **Configure parameters** for vehicle type
-5. **Calibrate sensors** before first flight
-
-### Sensor Integration
-#### Common Sensors
-- **IMU**: Inertial Measurement Unit
-- **GPS**: Global Positioning System
-- **Magnetometer**: Digital compass
-- **Barometer**: Altitude sensing
-- **Airspeed**: Fixed-wing flight data
-
-#### Research Sensors
-- **Cameras**: Visual data collection
-- **LiDAR**: 3D mapping and obstacle detection
-- **Environmental**: Temperature, humidity, air quality
-- **Custom**: Application-specific sensors
-
-### Power Systems
-#### Battery Selection
-- **Capacity**: Mission duration requirements
-- **Discharge rate**: Motor power demands
-- **Weight**: Performance impact
-- **Safety**: Proper handling and charging
-
-#### Power Distribution
-- **Main power bus**: High-current applications
-- **Servo power**: Control surface actuation
-- **Avionics power**: Flight controller and sensors
-- **Payload power**: Research equipment
-
-## Maintenance and Care
-
-### Regular Maintenance
-#### Pre-Flight Checks
-- **Visual inspection** of frame and components
-- **Propeller condition** and security
-- **Battery voltage** and condition
-- **Control surface** movement and trim
-- **Sensor calibration** status
-
-#### Post-Flight Procedures
-- **Battery safe handling** and storage
-- **Component inspection** for damage
-- **Data download** and backup
-- **Maintenance log** updates
-
-### Troubleshooting
-#### Common Issues
-- **Motor synchronization problems**
-- **GPS lock difficulties**
-- **Control surface binding**
-- **Power system failures**
-- **Sensor calibration drift**
-
-#### Diagnostic Tools
-- **Multimeter**: Electrical measurements
-- **Oscilloscope**: Signal analysis
-- **Log analysis**: Flight data review
-- **Bench testing**: Component verification
-
-## Safety Procedures
-
-### Operational Safety
-- **Pre-flight safety briefings**
-- **Designated flying areas**
-- **Emergency procedures**
-- **Fail-safe configurations**
-
-### Equipment Safety
-- **Battery handling protocols**
-- **Propeller safety guards**
-- **Emergency shutdown procedures**
-- **Personal protective equipment**
-
-## Resources
-
-### Manufacturers and Suppliers
-- **Flight Controllers**: Pixhawk, Cube series
-- **Motors and ESCs**: T-Motor, DJI, Hobbywing
-- **Frames**: DJI, Tarot, custom fabrication
-- **Batteries**: Turnigy, Tattu, Gens ACE
-
-### Documentation
-- **Assembly guides**: Step-by-step build instructions
-- **Configuration files**: Parameter sets for common builds
-- **Performance data**: Flight test results and comparisons
+| Name         | Type                |Description                                      |
+|--------------|---------------------|--------------------------------------------------|
+| [F450](F450)         | Underactuated Quadcopter | Standard quadcopter platform for basic research and training. |
+| [Crazyflie](Crazyflie)    | Underactuated Quadcopter | Small indoor quadcopter for swarm and formation flight experiments. |
+| [Faintail](Faintail)     | Underactuated Quadcopter | Custom quadcopter with an additional tail fan for forward and backward thrust. |
+| [Flamingo](Flamingo) | Fully Actuated Stacked Octocopter | - |
+| [Bluebird](Bluebird) | Fully Actuated Stacked Octocopter | - |
+| [Tōrea](Tōrea) | Fully Actuated Stacked Octocopter | - |
+| [Shoebill](Shoebill) | Fully Actuated Stacked Octocopter | Larger fixed tilt stacked octocopter for heavy payloads. |
+| [Ladybird](Ladybird) | Smaller Fully Actuated Planetary Hexacopter | - |
+| [P#1](P#1) | Larger Fully Actuated Planetary Hexacopter | - |
+| [Tiltrotor](Tiltrotor) | Variable Tilt Quadcopter | Quadcopter with tilting rotors for VTOL and horizontal flight. |
 
 ---
-[Previous: Simulation](Simulation) | [Back to Home](../Home) | [Next: Other Resources](Other)
+[Back to Home](../Home.md)

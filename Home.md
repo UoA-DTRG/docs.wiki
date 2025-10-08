@@ -6,8 +6,9 @@ DTRG is a research group within the Department of Mechanical and Mechatronics En
 
 **Visit our main website**: [dtrg.org](https://dtrg.org/)
 
-> **New to DTRG?**  
-> Start here: [Getting Started Guide](guides/Getting-Started)
+>[!TIP]
+>**New to DTRG?**  
+>Start here: [Getting Started Guide](guides/Getting-Started)
 
 ## Documentation Sections
 
@@ -20,12 +21,13 @@ Comprehensive guides and documentation for the custom fork of the PX4 autopilot 
 - Troubleshooting and debugging
 
 ### [Simulation](sections/Simulation)
-Simulation environments and tools for drone development
+Simulation environments and tools for drone development. DTRG utilises various simulations for testing and validation primarily built in Matlab. This section outlines the setup and usage of these tools.
 - Matlab/Simulink simulations
-(coming soon)
-- Gazebo simulation setup
-- SITL (Software In The Loop) testing
-- HITL (Hardware In The Loop) testing
+
+*coming soon:*
+- *Gazebo simulation setup*
+- *SITL (Software In The Loop) testing*
+- *HITL (Hardware In The Loop) testing*
 
 ### [UAVs](sections/UAVs)
 Hardware platforms and vehicle configurations

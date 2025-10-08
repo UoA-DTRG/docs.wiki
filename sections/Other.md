@@ -215,4 +215,4 @@ DTRG organizes annual indoor drone competitions to promote learning and innovati
 - **Professional consultants**
 
 ---
-[Previous: UAVs](UAVs) | [Back to Home](../Home)
+[Back to Home](../Home.md)
